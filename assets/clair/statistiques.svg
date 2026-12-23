@@ -1,4 +1,4 @@
-<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='544' viewBox='0 0 1000 544' role='img' aria-label='Statistiques GitHub : 358 contributions sur 12 mois, 60 jours actifs, 8 pull requests, s&#233;rie actuelle 1 jours, 15 d&#233;p&#244;ts publics, 3 &#233;toiles. Langages : PHP 71.7 %, Java 13.6 %, HTML 6.8 %, CSS 4.3 %, JavaScript 2.8 %, Autres 0.8 %'>
+<svg xmlns='http://www.w3.org/2000/svg' width='1000' height='544' viewBox='0 0 1000 544' role='img' aria-label='Statistiques GitHub : 360 contributions sur 12 mois, 61 jours actifs, 8 pull requests, s&#233;rie actuelle 2 jours, 15 d&#233;p&#244;ts publics, 3 &#233;toiles. Langages : PHP 71.7 %, Java 13.6 %, HTML 6.8 %, CSS 4.3 %, JavaScript 2.8 %, Autres 0.8 %'>
 <style>
 .sans{font-family:'Segoe UI Variable Display','Segoe UI',Inter,-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif}
 .mono{font-family:'JetBrains Mono','Cascadia Code','SF Mono',Consolas,'Liberation Mono',Menlo,monospace}
@@ -28,20 +28,20 @@
 </g>
 <circle cx='28' cy='22' r='6' fill='#FF5F57'/><circle cx='48' cy='22' r='6' fill='#FEBC2E'/><circle cx='68' cy='22' r='6' fill='#28C840'/>
 <text class='mono' x='500' y='27' font-size='13' fill='#57606A' text-anchor='middle'>joshua-hermilly &#8212; statistiques.json</text>
-<text class='mono' x='972' y='27' font-size='12' fill='#8C959F' text-anchor='end'>mis &#224; jour le 22 d&#233;c. 2026</text>
+<text class='mono' x='972' y='27' font-size='12' fill='#8C959F' text-anchor='end'>mis &#224; jour le 23 d&#233;c. 2026</text>
 <text class='mono' x='28' y='74' font-size='11' font-weight='700' fill='#D7261C' letter-spacing='1.4'>TABLEAU DE BORD &#183; 12 DERNIERS MOIS</text>
 <g class='ap' style='animation-delay:0.15s'>
 <rect x='28' y='90' width='147.33' height='100' rx='12' fill='#F4F6F8' stroke='#D9DEE4' stroke-width='1.5'/>
 <path d='M42 91.5 H161.33' stroke='#D7261C' stroke-width='3' stroke-linecap='round'/>
 <text class='mono' x='101.67' y='118' font-size='10.5' font-weight='700' fill='#D7261C' letter-spacing='1.1' text-anchor='middle'>CONTRIBUTIONS</text>
-<text class='sans' x='101.67' y='155' font-size='36' font-weight='800' fill='#16191D' text-anchor='middle'>358</text>
+<text class='sans' x='101.67' y='155' font-size='36' font-weight='800' fill='#16191D' text-anchor='middle'>360</text>
 <text class='mono' x='101.67' y='176' font-size='10.5' fill='#8C959F' text-anchor='middle'>sur 12 mois</text>
 </g>
 <g class='ap' style='animation-delay:0.23s'>
 <rect x='187.33' y='90' width='147.33' height='100' rx='12' fill='#F4F6F8' stroke='#D9DEE4' stroke-width='1.5'/>
 <path d='M201.33 91.5 H320.66' stroke='#1A7F37' stroke-width='3' stroke-linecap='round'/>
 <text class='mono' x='261' y='118' font-size='10.5' font-weight='700' fill='#1A7F37' letter-spacing='1.1' text-anchor='middle'>JOURS ACTIFS</text>
-<text class='sans' x='261' y='155' font-size='36' font-weight='800' fill='#16191D' text-anchor='middle'>60</text>
+<text class='sans' x='261' y='155' font-size='36' font-weight='800' fill='#16191D' text-anchor='middle'>61</text>
 <text class='mono' x='261' y='176' font-size='10.5' fill='#8C959F' text-anchor='middle'>sur 12 mois</text>
 </g>
 <g class='ap' style='animation-delay:0.31s'>
@@ -55,7 +55,7 @@
 <rect x='505.99' y='90' width='147.33' height='100' rx='12' fill='#F4F6F8' stroke='#D9DEE4' stroke-width='1.5'/>
 <path d='M519.99 91.5 H639.32' stroke='#9A6700' stroke-width='3' stroke-linecap='round'/>
 <text class='mono' x='579.66' y='118' font-size='10.5' font-weight='700' fill='#9A6700' letter-spacing='1.1' text-anchor='middle'>S&#201;RIE ACTUELLE</text>
-<text class='sans' x='579.66' y='155' font-size='36' font-weight='800' fill='#16191D' text-anchor='middle'>1 j</text>
+<text class='sans' x='579.66' y='155' font-size='36' font-weight='800' fill='#16191D' text-anchor='middle'>2 j</text>
 <text class='mono' x='579.66' y='176' font-size='10.5' fill='#8C959F' text-anchor='middle'>record : 5 j</text>
 </g>
 <g class='ap' style='animation-delay:0.47s'>
@@ -78,8 +78,8 @@
 <path d='M62 356 H972' stroke='#D9DEE4' stroke-width='1.5'/>
 <text class='mono' x='52' y='250' font-size='10.5' fill='#8C959F' text-anchor='end'>71</text>
 <text class='mono' x='52' y='360' font-size='10.5' fill='#8C959F' text-anchor='end'>0</text>
-<path class='ap' style='animation-delay:0.6s' d='M62 354.45 L79.5 356 L97 346.7 L114.5 356 L132 356 L149.5 351.35 L167 349.8 L184.5 352.9 L202 354.45 L219.5 354.45 L237 338.96 L254.5 314.17 L272 321.92 L289.5 351.35 L307 356 L324.5 354.45 L342 354.45 L359.5 356 L377 354.45 L394.5 343.61 L412 356 L429.5 356 L447 356 L464.5 352.9 L482 356 L499.5 356 L517 356 L534.5 354.45 L552 356 L569.5 356 L587 356 L604.5 352.9 L622 351.35 L639.5 356 L657 356 L674.5 356 L692 354.45 L709.5 356 L727 325.01 L744.5 356 L762 356 L779.5 354.45 L797 356 L814.5 356 L832 246 L849.5 311.07 L867 338.96 L884.5 294.03 L902 356 L919.5 356 L937 253.75 L954.5 328.11 L972 354.45 L972 356 L62 356 Z' fill='url(#aire)'/>
-<path class='tr' pathLength='1' d='M62 354.45 L79.5 356 L97 346.7 L114.5 356 L132 356 L149.5 351.35 L167 349.8 L184.5 352.9 L202 354.45 L219.5 354.45 L237 338.96 L254.5 314.17 L272 321.92 L289.5 351.35 L307 356 L324.5 354.45 L342 354.45 L359.5 356 L377 354.45 L394.5 343.61 L412 356 L429.5 356 L447 356 L464.5 352.9 L482 356 L499.5 356 L517 356 L534.5 354.45 L552 356 L569.5 356 L587 356 L604.5 352.9 L622 351.35 L639.5 356 L657 356 L674.5 356 L692 354.45 L709.5 356 L727 325.01 L744.5 356 L762 356 L779.5 354.45 L797 356 L814.5 356 L832 246 L849.5 311.07 L867 338.96 L884.5 294.03 L902 356 L919.5 356 L937 253.75 L954.5 328.11 L972 354.45' fill='none' stroke='#D7261C' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round' style='animation-delay:0.3s'/>
+<path class='ap' style='animation-delay:0.6s' d='M62 354.45 L79.5 356 L97 346.7 L114.5 356 L132 356 L149.5 351.35 L167 349.8 L184.5 352.9 L202 354.45 L219.5 354.45 L237 338.96 L254.5 314.17 L272 321.92 L289.5 351.35 L307 356 L324.5 354.45 L342 354.45 L359.5 356 L377 354.45 L394.5 343.61 L412 356 L429.5 356 L447 356 L464.5 352.9 L482 356 L499.5 356 L517 356 L534.5 354.45 L552 356 L569.5 356 L587 356 L604.5 352.9 L622 351.35 L639.5 356 L657 356 L674.5 356 L692 354.45 L709.5 356 L727 325.01 L744.5 356 L762 356 L779.5 354.45 L797 356 L814.5 356 L832 246 L849.5 311.07 L867 338.96 L884.5 294.03 L902 356 L919.5 356 L937 253.75 L954.5 328.11 L972 351.35 L972 356 L62 356 Z' fill='url(#aire)'/>
+<path class='tr' pathLength='1' d='M62 354.45 L79.5 356 L97 346.7 L114.5 356 L132 356 L149.5 351.35 L167 349.8 L184.5 352.9 L202 354.45 L219.5 354.45 L237 338.96 L254.5 314.17 L272 321.92 L289.5 351.35 L307 356 L324.5 354.45 L342 354.45 L359.5 356 L377 354.45 L394.5 343.61 L412 356 L429.5 356 L447 356 L464.5 352.9 L482 356 L499.5 356 L517 356 L534.5 354.45 L552 356 L569.5 356 L587 356 L604.5 352.9 L622 351.35 L639.5 356 L657 356 L674.5 356 L692 354.45 L709.5 356 L727 325.01 L744.5 356 L762 356 L779.5 354.45 L797 356 L814.5 356 L832 246 L849.5 311.07 L867 338.96 L884.5 294.03 L902 356 L919.5 356 L937 253.75 L954.5 328.11 L972 351.35' fill='none' stroke='#D7261C' stroke-width='2.4' stroke-linejoin='round' stroke-linecap='round' style='animation-delay:0.3s'/>
 <text class='mono' x='62' y='378' font-size='10.5' fill='#8C959F'>d&#233;c.</text><text class='mono' x='167' y='378' font-size='10.5' fill='#8C959F'>f&#233;vr.</text><text class='mono' x='237' y='378' font-size='10.5' fill='#8C959F'>mars</text><text class='mono' x='324.5' y='378' font-size='10.5' fill='#8C959F'>avr.</text><text class='mono' x='394.5' y='378' font-size='10.5' fill='#8C959F'>mai</text><text class='mono' x='482' y='378' font-size='10.5' fill='#8C959F'>juin</text><text class='mono' x='552' y='378' font-size='10.5' fill='#8C959F'>juil.</text><text class='mono' x='622' y='378' font-size='10.5' fill='#8C959F'>ao&#251;t</text><text class='mono' x='709.5' y='378' font-size='10.5' fill='#8C959F'>sept.</text><text class='mono' x='779.5' y='378' font-size='10.5' fill='#8C959F'>oct.</text><text class='mono' x='849.5' y='378' font-size='10.5' fill='#8C959F'>nov.</text><text class='mono' x='937' y='378' font-size='10.5' fill='#8C959F'>d&#233;c.</text>
 <g class='ap' style='animation-delay:1.4s'><circle cx='832' cy='246' r='5.5' fill='#FFFFFF' stroke='#D7261C' stroke-width='2.5'/><text class='mono' x='818' y='250' font-size='11' font-weight='700' fill='#16191D' text-anchor='end'>pic : 71 contributions</text></g>
 <text class='mono' x='28' y='418' font-size='11' font-weight='700' fill='#D7261C' letter-spacing='1.4'>R&#201;PARTITION &#183; LANGAGES DES D&#201;P&#212;TS PUBLICS</text>
